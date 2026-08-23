@@ -1,0 +1,58 @@
+Removed Pin From Net: NetName=GND Pin=J1-2
+Removed Pin From Net: NetName=I2C_SDA Pin=J1-3
+Removed Pin From Net: NetName=AVDD_2V8 Pin=J1-4
+Removed Pin From Net: NetName=I2C_SCL Pin=J1-5
+Removed Pin From Net: NetName=CAM_RESET Pin=J1-6
+Removed Pin From Net: NetName=DVP_VSYNC Pin=J1-7
+Removed Pin From Net: NetName=CAM_PWDN Pin=J1-8
+Removed Pin From Net: NetName=DVP_HREF Pin=J1-9
+Removed Pin From Net: NetName=DVDD_1V2 Pin=J1-10
+Removed Pin From Net: NetName=DOVDD_2V8 Pin=J1-11
+Removed Pin From Net: NetName=DVP_Y9 Pin=J1-12
+Removed Pin From Net: NetName=XMCLK Pin=J1-13
+Removed Pin From Net: NetName=DVP_Y8 Pin=J1-14
+Removed Pin From Net: NetName=GND Pin=J1-15
+Removed Pin From Net: NetName=DVP_Y7 Pin=J1-16
+Removed Pin From Net: NetName=DVP_PCLK Pin=J1-17
+Removed Pin From Net: NetName=DVP_Y6 Pin=J1-18
+Removed Pin From Net: NetName=DVP_Y2 Pin=J1-19
+Removed Pin From Net: NetName=DVP_Y5 Pin=J1-20
+Removed Pin From Net: NetName=DVP_Y3 Pin=J1-21
+Removed Pin From Net: NetName=DVP_Y4 Pin=J1-22
+Removed Pin From Net: NetName=GND Pin=J1-S1
+Removed Pin From Net: NetName=GND Pin=J1-S2
+Removed Member From Class: ClassName=Schematic_ESP32 Member=J1
+Added Component: Designator=J?(MOLEX_5051102491)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/5051102491/Molex/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Molex"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "5051102491"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/5051102491/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/5051102491/Molex/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=DVP_Y4 Pin=J?-3
+Added Pin To Net: NetName=DVP_Y3 Pin=J?-4
+Added Pin To Net: NetName=DVP_Y5 Pin=J?-5
+Added Pin To Net: NetName=DVP_Y2 Pin=J?-6
+Added Pin To Net: NetName=DVP_Y6 Pin=J?-7
+Added Pin To Net: NetName=DVP_PCLK Pin=J?-8
+Added Pin To Net: NetName=DVP_Y7 Pin=J?-9
+Added Pin To Net: NetName=GND Pin=J?-10
+Added Pin To Net: NetName=DVP_Y8 Pin=J?-11
+Added Pin To Net: NetName=XMCLK Pin=J?-12
+Added Pin To Net: NetName=DVP_Y9 Pin=J?-13
+Added Pin To Net: NetName=DOVDD_2V8 Pin=J?-14
+Added Pin To Net: NetName=DVDD_1V2 Pin=J?-15
+Added Pin To Net: NetName=DVP_HREF Pin=J?-16
+Added Pin To Net: NetName=CAM_PWDN Pin=J?-17
+Added Pin To Net: NetName=DVP_VSYNC Pin=J?-18
+Added Pin To Net: NetName=CAM_RESET Pin=J?-19
+Added Pin To Net: NetName=I2C_SCL Pin=J?-20
+Added Pin To Net: NetName=AVDD_2V8 Pin=J?-21
+Added Pin To Net: NetName=I2C_SDA Pin=J?-22
+Added Pin To Net: NetName=GND Pin=J?-23
+Added Pin To Net: NetName=GND Pin=J?-S1
+Added Pin To Net: NetName=GND Pin=J?-S2
+Added Member To Class: ClassName=Schematic_ESP32 Member=Component J? 5051102491

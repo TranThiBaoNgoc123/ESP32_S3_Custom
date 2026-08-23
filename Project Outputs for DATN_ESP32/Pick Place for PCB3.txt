@@ -1,0 +1,66 @@
+Altium Designer Pick and Place Locations
+D:\Zalo Received Files\DATN_ESP32_1905\DATN_ESP32\Project Outputs for DATN_ESP32\Pick Place for PCB3.txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       19/05/25
+Time:       11:20
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mil
+
+Designator Comment                    Layer    Footprint                    Center-X(mil) Center-Y(mil) Rotation Description                                                                                                      
+U3         PMIC-XC6206P122MR(SOT23)   TopLayer SOT-23                       3171.968      693.465       270      "Linear Voltage Regulator IC Output"                                                                             
+R7         4K7                        TopLayer RM-0805                      413.386       186.508       270      "Resistor SMD"                                                                                                   
+R11        4K7                        TopLayer RM-0805                      501.968       186.508       270      "Resistor SMD"                                                                                                   
+U1         AMS1117                    TopLayer SOT229P700X180-4N            3176.535      1214.095      180      "1A LOW DROPOUT VOLTAGE REGULATOR SOT-223"                                                                       
+H1         "Header 2P 2.54 Duc Thang" TopLayer XH2.54M-2                    3385.039      1840.551      180      C?m                                                                                                              
+JP9        "JP 1x4 2.54"              TopLayer JP_1x4_DT                    1601.968      1889.764      180      C?m                                                                                                              
+JP8        "JP 1x4 2.54"              TopLayer JP_1x4_DT                    3181.496      196.850       180      C?m                                                                                                              
+JP7        "JP 1x4 2.54"              TopLayer JP_1x4_DT                    2687.795      196.850       180      C?m                                                                                                              
+JP6        "JP 1x4 2.54"              TopLayer JP_1x4_DT                    2195.669      196.850       180      C?m                                                                                                              
+JP5        "JP 1x4 2.54"              TopLayer JP_1x4_DT                    716.142       1889.764      0        C?m                                                                                                              
+JP4        "JP 1x3 2.54"              TopLayer JP_1x3_DT                    1150.000      1889.764      0        C?m                                                                                                              
+JP3        "JP 1x5 2.54"              TopLayer JP_1x5_DT                    2890.551      1689.764      180      C?m                                                                                                              
+JP2        "JP 2x5 2.54"              TopLayer JP_2x5_DT                    2890.551      1839.764      180      C?m                                                                                                              
+J1         5051102491                 TopLayer MOLEX_5051102491             2100.394      1023.622      270      "24 Position FFC, FPC Connector Contacts, Bottom 0.020 (0.50mm) Surface Mount, Right Angle"                      
+L1         "LED 0805"                 TopLayer LED-0805-Red                 856.299       186.508       270      Dán                                                                                                              
+L2         "LED 0805"                 TopLayer LED-0805-Red                 679.134       186.508       270      Dán                                                                                                              
+JP1        "JP 1x6 2.54"              TopLayer JP_1x6_DT                    2205.512      1889.764      180      C?m                                                                                                              
+F1         "Fuse 5V/1.5A"             TopLayer tro_smd_1206                 3495.905      1305.433      0        Dán                                                                                                              
+R13        10K                        TopLayer RM-0805                      519.524       1791.339      0        "Resistor SMD"                                                                                                   
+R12        1K                         TopLayer RM-0805                      590.551       185.508       270      "Resistor SMD"                                                                                                   
+R8         1K                         TopLayer RM-0805                      944.882       186.508       90       "Resistor SMD"                                                                                                   
+R6         1K                         TopLayer RM-0805                      767.716       186.508       270      "Resistor SMD"                                                                                                   
+R1         0                          TopLayer RM-0805                      2844.488      693.465       270      "Resistor SMD"                                                                                                   
+R2         0                          TopLayer RM-0805                      2844.488      914.854       270      "Resistor SMD"                                                                                                   
+R3         0                          TopLayer RM-0805                      2421.760      816.929       0        "Resistor SMD"                                                                                                   
+R9         10K                        TopLayer RM-0805                      1801.681      393.701       0        "Resistor SMD"                                                                                                   
+R5         10K                        TopLayer RM-0805                      2421.760      994.095       0        "Resistor SMD"                                                                                                   
+R4         10K                        TopLayer RM-0805                      2421.760      905.512       0        "Resistor SMD"                                                                                                   
+C4         0.1uF                      TopLayer CM-0805                      2420.760      1082.677      180      "Cap SMD"                                                                                                        
+C1         10uF                       TopLayer CM-0805                      3031.496      916.745       270      "Cap SMD"                                                                                                        
+C7         4.7uF                      TopLayer CM-0805                      2421.760      722.441       180      "Cap SMD"                                                                                                        
+C6         0.1uF                      TopLayer CM-0805                      2420.760      1279.528      180      "Cap SMD"                                                                                                        
+C5         4.7uF                      TopLayer CM-0805                      2420.760      1383.858      180      "Cap SMD"                                                                                                        
+U4         ESP32-S3-WROOM-1U-N16R8    TopLayer XCVR_ESP32-S3-WROOM-1U-N16R8 396.063       1045.276      90       "Bluetooth, WiFi 802.11b/g/n, Bluetooth v5.0 Transceiver Module 2.4GHz Antenna Not Included, U.FL Surface Mount" 
+U2         XC6206P282MR-G             TopLayer VREG_XC6206P282MR-G          3171.968      916.745       0        "Linear Voltage Regulator IC Positive Fixed 1 Output 150mA SOT-23"                                               
+U5         74HC245D                   TopLayer SOIC127P1032X265-20N         1604.331      1535.433      270      "Transceiver, Non-Inverting 1 Element 8 Bit per Element 3-State Output 20-SOIC"                                  
+SW2        SW                         TopLayer SW4_SMD                      1722.441      216.536       0        "Switch button 2 pin"                                                                                            
+SW1        SW                         TopLayer SW4_SMD                      1279.527      216.536       0        "Switch button 2 pin"                                                                                            
+R14        10K                        TopLayer RM-0805                      519.524       1722.441      0        "Resistor SMD"                                                                                                   
+R10        10K                        TopLayer RM-0805                      1358.768      393.701       0        "Resistor SMD"                                                                                                   
+C3         4.7uF                      TopLayer CM-0805                      2420.760      1181.102      180      "Cap SMD"                                                                                                        
+C2         10uF                       TopLayer CM-0805                      2934.488      916.745       270      "Cap SMD"                                                                                                        
+C9         10uF                       TopLayer CM-0805                      2934.488      1165.359      90       "Cap SMD"                                                                                                        
+C8         0.1uF                      TopLayer CM-0805                      3308.976      692.965       270      "Cap SMD"                                                                                                        
+C11        0.1uF                      TopLayer CM-0805                      3558.897      1165.359      90       "Cap SMD"                                                                                                        
+C10        10uF                       TopLayer CM-0805                      3436.850      1165.359      90       "Cap SMD"                                                                                                        
+C13        10uF                       TopLayer CM-0805                      3031.496      693.465       270      "Cap SMD"                                                                                                        
+C12        10uF                       TopLayer CM-0805                      2934.488      693.465       270      "Cap SMD"                                                                                                        
+C14        10uF                       TopLayer CM-0805                      3304.409      916.745       270      "Cap SMD"                                                                                                        
+C16        1uF                        TopLayer CM-0805                      1644.201      393.701       0        "Cap SMD"                                                                                                        
+C15        1uF                        TopLayer CM-0805                      1201.287      393.701       0        "Cap SMD"                                                                                                        
+C18        10uF                       TopLayer CM-0805                      98.528        262.189       0        "Cap SMD"                                                                                                        
+C17        0.1uF                      TopLayer CM-0805                      98.425        154.527       0        "Cap SMD"                                                                                                        

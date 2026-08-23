@@ -1,0 +1,291 @@
+Removed Pin From Net: NetName=DVDD_1V2 Pin=C1-2
+Removed Pin From Net: NetName=VDD_2V8 Pin=C3-2
+Removed Pin From Net: NetName=AVDD_2V8 Pin=C5-2
+Removed Pin From Net: NetName=DOVDD_2V8 Pin=C7-2
+Removed Pin From Net: NetName=GND Pin=J2-1
+Removed Pin From Net: NetName=GPIO20 Pin=J2-2
+Removed Pin From Net: NetName=GPIO19 Pin=J2-3
+Removed Pin From Net: NetName=5V Pin=J2-4
+Removed Pin From Net: NetName=GPIO46 Pin=J3-2
+Removed Pin From Net: NetName=GPIO45 Pin=J3-3
+Removed Pin From Net: NetName=5V Pin=J3-4
+Removed Pin From Net: NetName=GND Pin=J4-1
+Removed Pin From Net: NetName=GPIO38 Pin=J4-2
+Removed Pin From Net: NetName=GPIO48 Pin=J4-3
+Removed Pin From Net: NetName=5V Pin=J4-4
+Removed Pin From Net: NetName=GPIO47 Pin=J5-2
+Removed Pin From Net: NetName=GPIO21 Pin=J5-3
+Removed Pin From Net: NetName=5V Pin=J5-4
+Removed Pin From Net: NetName=RXD0 Pin=J6-2
+Removed Pin From Net: NetName=TXD0 Pin=J6-3
+Removed Pin From Net: NetName=3V3 Pin=J6-4
+Removed Pin From Net: NetName=NetF1_2 Pin=J7-2
+Removed Pin From Net: NetName=3V3 Pin=J9-1
+Removed Pin From Net: NetName=3V3 Pin=J9-2
+Removed Pin From Net: NetName=3V3 Pin=J9-3
+Removed Pin From Net: NetName=3V3 Pin=J9-4
+Removed Pin From Net: NetName=3V3 Pin=J9-5
+Removed Pin From Net: NetName=GPIO37 Pin=J10-1
+Removed Pin From Net: NetName=GPIO36 Pin=J10-2
+Removed Pin From Net: NetName=GPIO35 Pin=J10-3
+Removed Pin From Net: NetName=5V Pin=JP3-1
+Removed Pin From Net: NetName=5V Pin=JP3-2
+Removed Pin From Net: NetName=5V Pin=JP3-3
+Removed Pin From Net: NetName=5V Pin=JP3-4
+Removed Pin From Net: NetName=5V Pin=JP3-5
+Removed Pin From Net: NetName=GND Pin=JP3-6
+Removed Pin From Net: NetName=GND Pin=JP3-7
+Removed Pin From Net: NetName=GND Pin=JP3-8
+Removed Pin From Net: NetName=GND Pin=JP3-9
+Removed Pin From Net: NetName=GND Pin=JP3-10
+Removed Pin From Net: NetName=I2C_SDA Pin=R6-1
+Removed Pin From Net: NetName=NetL1_1 Pin=R7-1
+Removed Pin From Net: NetName=I2C_SCL Pin=R8-1
+Removed Pin From Net: NetName=3V3 Pin=R8-2
+Removed Pin From Net: NetName=GPIO3 Pin=R9-1
+Removed Pin From Net: NetName=NetL1_1 Pin=R9-2
+Removed Pin From Net: NetName=BOOT Pin=R10-1
+Removed Pin From Net: NetName=EN/RST Pin=R11-1
+Removed Pin From Net: NetName=TXD0 Pin=R12-1
+Removed Pin From Net: NetName=3V3 Pin=R12-2
+Removed Pin From Net: NetName=RXD0 Pin=R13-1
+Removed Pin From Net: NetName=NetL2_1 Pin=R14-1
+Removed Pin From Net: NetName=5V Pin=U4-1
+Removed Pin From Net: NetName=GPIO1 Pin=U4-2
+Removed Pin From Net: NetName=GPIO39 Pin=U4-3
+Removed Pin From Net: NetName=GPIO40 Pin=U4-4
+Removed Pin From Net: NetName=GPIO41 Pin=U4-5
+Removed Pin From Net: NetName=GPIO42 Pin=U4-6
+Removed Pin From Net: NetName=GPIO1 Pin=U4-7
+Removed Pin From Net: NetName=GND Pin=U4-10
+Removed Pin From Net: NetName=NetJP1_6 Pin=U4-13
+Removed Pin From Net: NetName=NetJP1_5 Pin=U4-14
+Removed Pin From Net: NetName=NetJP1_4 Pin=U4-15
+Removed Pin From Net: NetName=NetJP1_3 Pin=U4-16
+Removed Pin From Net: NetName=NetJP1_2 Pin=U4-17
+Removed Pin From Net: NetName=NetJP1_1 Pin=U4-18
+Removed Pin From Net: NetName=GND Pin=U4-19
+Removed Pin From Net: NetName=5V Pin=U4-20
+Removed Pin From Net: NetName=GND Pin=U5-1
+Removed Pin From Net: NetName=3V3 Pin=U5-2
+Removed Pin From Net: NetName=EN/RST Pin=U5-3
+Removed Pin From Net: NetName=I2C_SDA Pin=U5-4
+Removed Pin From Net: NetName=I2C_SCL Pin=U5-5
+Removed Pin From Net: NetName=DVP_VSYNC Pin=U5-6
+Removed Pin From Net: NetName=DVP_HREF Pin=U5-7
+Removed Pin From Net: NetName=XMCLK Pin=U5-8
+Removed Pin From Net: NetName=DVP_Y9 Pin=U5-9
+Removed Pin From Net: NetName=DVP_Y8 Pin=U5-10
+Removed Pin From Net: NetName=DVP_Y7 Pin=U5-11
+Removed Pin From Net: NetName=DVP_Y4 Pin=U5-12
+Removed Pin From Net: NetName=GPIO19 Pin=U5-13
+Removed Pin From Net: NetName=GPIO20 Pin=U5-14
+Removed Pin From Net: NetName=GPIO3 Pin=U5-15
+Removed Pin From Net: NetName=GPIO46 Pin=U5-16
+Removed Pin From Net: NetName=DVP_Y3 Pin=U5-17
+Removed Pin From Net: NetName=DVP_Y5 Pin=U5-18
+Removed Pin From Net: NetName=DVP_Y2 Pin=U5-19
+Removed Pin From Net: NetName=DVP_Y6 Pin=U5-20
+Removed Pin From Net: NetName=DVP_PCLK Pin=U5-21
+Removed Pin From Net: NetName=GPIO21 Pin=U5-23
+Removed Pin From Net: NetName=GPIO47 Pin=U5-24
+Removed Pin From Net: NetName=GPIO48 Pin=U5-25
+Removed Pin From Net: NetName=GPIO45 Pin=U5-26
+Removed Pin From Net: NetName=BOOT Pin=U5-27
+Removed Pin From Net: NetName=GPIO35 Pin=U5-28
+Removed Pin From Net: NetName=GPIO36 Pin=U5-29
+Removed Pin From Net: NetName=GPIO37 Pin=U5-30
+Removed Pin From Net: NetName=GPIO38 Pin=U5-31
+Removed Pin From Net: NetName=GPIO39 Pin=U5-32
+Removed Pin From Net: NetName=GPIO40 Pin=U5-33
+Removed Pin From Net: NetName=GPIO41 Pin=U5-34
+Removed Pin From Net: NetName=GPIO42 Pin=U5-35
+Removed Pin From Net: NetName=RXD0 Pin=U5-36
+Removed Pin From Net: NetName=TXD0 Pin=U5-37
+Removed Pin From Net: NetName=CAM_PWDN Pin=U5-38
+Removed Pin From Net: NetName=GPIO1 Pin=U5-39
+Removed Pin From Net: NetName=GND Pin=U5-40
+Removed Pin From Net: NetName=GND Pin=U5-41_1
+Removed Pin From Net: NetName=GND Pin=U5-41_2
+Removed Pin From Net: NetName=GND Pin=U5-41_3
+Removed Pin From Net: NetName=GND Pin=U5-41_4
+Removed Pin From Net: NetName=GND Pin=U5-41_5
+Removed Pin From Net: NetName=GND Pin=U5-41_6
+Removed Pin From Net: NetName=GND Pin=U5-41_7
+Removed Pin From Net: NetName=GND Pin=U5-41_8
+Removed Pin From Net: NetName=GND Pin=U5-41_9
+Removed Member From Class: ClassName=Schematic_ESP32 Member=J10
+Removed Member From Class: ClassName=Schematic_ESP32 Member=JP3
+Change Footprint: Footprint Not Found JP4
+Change Footprint: Footprint Not Found J2
+Change Footprint: Footprint Not Found JP3
+Change Footprint: Footprint Not Found JP5
+Change Footprint: Footprint Not Found JP4
+Change Footprint: Footprint Not Found XCVR_ESP32-S3-WROOM-1U-N16R8
+Change Footprint: Footprint Not Found SOIC127P1032X265-20N
+Change Component Comment : Designator=C7 Old Comment=0.1uF New Comment=4.7uF
+Change Component Comment : Designator=R7 Old Comment=1K New Comment=4K7
+Change Component Comment : Designator=R9 Old Comment=1K New Comment=10K
+Change Component Comment : Designator=R14 Old Comment=1K New Comment=10K
+Change Component Comment : Designator=C6 Old Comment=4.7uF New Comment=0.1uF
+Change Component Comment : Designator=C1 Old Comment=4.7uF New Comment=10uF
+Change Component Comment : Designator=R6 Old Comment=4K7 New Comment=1K
+Change Component Comment : Designator=R8 Old Comment=4K7 New Comment=1K
+Change Component Comment : Designator=R12 Old Comment=10K New Comment=1K
+Change Component Comment : Designator=R11 Old Comment=10K New Comment=4K7
+Change Component Comment : Designator=C3 Old Comment=10uF New Comment=4.7uF
+Change Component Comment : Designator=U4 Old Comment=74HC245D New Comment=ESP32-S3-WROOM-1U-N16R8
+Change Component Comment : Designator=U5 Old Comment=ESP32-S3-WROOM-1U-N16R8 New Comment=74HC245D
+Change Component Comment : Designator=J7 Old Comment=Jumper 2 New Comment=Jumper 4
+Change Component Comment : Designator=J3 Old Comment=Jumper 4 New Comment=Jumper 2
+Change Component Comment : Designator=J4 Old Comment=Jumper 4 New Comment=Jumper 3
+Change Component Comment : Designator=J2 Old Comment=Jumper 4 New Comment=Jumper 5
+Change Component Comment : Designator=J9 Old Comment=Jumper 5 New Comment=Jumper 4
+Change component parameters: Designator = "J3" ("J3"); Footprint = "JP4"; UniqueID = "\CLNLTOWX" ("\CLNLTOWX")
+Change component parameters (AddParameter): Name = "Value"; Value = "JP 2"; VariantName = "[No Variations]"
+Change component parameters: Designator = "J7" ("J7"); Footprint = "J2"; UniqueID = "\YWTZKZZI" ("\YWTZKZZI")
+Change component parameters (AddParameter): Name = "Value"; Value = "J3"; VariantName = "[No Variations]"
+Change component parameters: Designator = "U4" ("U4"); Footprint = "SOIC127P1032X265-20N"; UniqueID = "\JEWXJTRU" ("\JEWXJTRU")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ESP32-S3-WROOM-1U-N16R8/Espressif+Systems/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Espressif Systems"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "ESP32-S3-WROOM-1U-N16R8"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ESP32-S3-WROOM-1U-N16R8/Espressif+Systems/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "U5" ("U5"); Footprint = "XCVR_ESP32-S3-WROOM-1U-N16R8"; UniqueID = "\IKIBTRZO" ("\IKIBTRZO")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/74HC245D/Toshiba/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Toshiba"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "74HC245D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SOIC-20 Freescale Semiconductor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/74HC245D/Toshiba/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add Component: Footprint Not Found JP4
+Added Component: Designator=JP2(JP 2x5 DT)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH002686"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðôi Ð?c 2.54MM 2x40P Th?ng 11MM"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VDD_2V8 Pin=C1-2
+Added Pin To Net: NetName=DVDD_1V2 Pin=C3-2
+Added Pin To Net: NetName=DOVDD_2V8 Pin=C5-2
+Added Pin To Net: NetName=AVDD_2V8 Pin=C7-2
+Added Pin To Net: NetName=3V3 Pin=J2-1
+Added Pin To Net: NetName=3V3 Pin=J2-2
+Added Pin To Net: NetName=3V3 Pin=J2-3
+Added Pin To Net: NetName=3V3 Pin=J2-4
+Add Pin To Net: Unknown Pin: Pin J2-5
+Added Pin To Net: NetName=NetF1_2 Pin=J3-2
+Added Pin To Net: NetName=GPIO37 Pin=J4-1
+Added Pin To Net: NetName=GPIO36 Pin=J4-2
+Added Pin To Net: NetName=GPIO35 Pin=J4-3
+Added Pin To Net: NetName=RXD0 Pin=J5-2
+Added Pin To Net: NetName=TXD0 Pin=J5-3
+Added Pin To Net: NetName=3V3 Pin=J5-4
+Added Pin To Net: NetName=GPIO20 Pin=J6-2
+Added Pin To Net: NetName=GPIO19 Pin=J6-3
+Added Pin To Net: NetName=5V Pin=J6-4
+Added Pin To Net: NetName=GPIO46 Pin=J7-2
+Add Pin To Net: Unknown Pin: Pin J7-3
+Add Pin To Net: Unknown Pin: Pin J7-4
+Add Pin To Net: Unknown Pin: Pin J8-1
+Add Pin To Net: Unknown Pin: Pin J8-2
+Add Pin To Net: Unknown Pin: Pin J8-3
+Add Pin To Net: Unknown Pin: Pin J8-4
+Added Pin To Net: NetName=GND Pin=J9-1
+Added Pin To Net: NetName=GPIO47 Pin=J9-2
+Added Pin To Net: NetName=GPIO21 Pin=J9-3
+Added Pin To Net: NetName=5V Pin=J9-4
+Added Pin To Net: NetName=5V Pin=JP2-1
+Added Pin To Net: NetName=5V Pin=JP2-2
+Added Pin To Net: NetName=5V Pin=JP2-3
+Added Pin To Net: NetName=5V Pin=JP2-4
+Added Pin To Net: NetName=5V Pin=JP2-5
+Added Pin To Net: NetName=GND Pin=JP2-6
+Added Pin To Net: NetName=GND Pin=JP2-7
+Added Pin To Net: NetName=GND Pin=JP2-8
+Added Pin To Net: NetName=GND Pin=JP2-9
+Added Pin To Net: NetName=GND Pin=JP2-10
+Added Pin To Net: NetName=NetL1_1 Pin=R6-1
+Added Pin To Net: NetName=I2C_SDA Pin=R7-1
+Added Pin To Net: NetName=GPIO3 Pin=R8-1
+Added Pin To Net: NetName=NetL1_1 Pin=R8-2
+Added Pin To Net: NetName=BOOT Pin=R9-1
+Added Pin To Net: NetName=3V3 Pin=R9-2
+Added Pin To Net: NetName=EN/RST Pin=R10-1
+Added Pin To Net: NetName=I2C_SCL Pin=R11-1
+Added Pin To Net: NetName=NetL2_1 Pin=R12-1
+Added Pin To Net: NetName=TXD0 Pin=R13-1
+Added Pin To Net: NetName=RXD0 Pin=R14-1
+Added Pin To Net: NetName=3V3 Pin=R14-2
+Added Pin To Net: NetName=GND Pin=U4-1
+Added Pin To Net: NetName=3V3 Pin=U4-2
+Added Pin To Net: NetName=EN/RST Pin=U4-3
+Added Pin To Net: NetName=I2C_SDA Pin=U4-4
+Added Pin To Net: NetName=I2C_SCL Pin=U4-5
+Added Pin To Net: NetName=DVP_VSYNC Pin=U4-6
+Added Pin To Net: NetName=DVP_HREF Pin=U4-7
+Added Pin To Net: NetName=XMCLK Pin=U4-8
+Added Pin To Net: NetName=DVP_Y9 Pin=U4-9
+Added Pin To Net: NetName=DVP_Y8 Pin=U4-10
+Added Pin To Net: NetName=DVP_Y7 Pin=U4-11
+Added Pin To Net: NetName=DVP_Y4 Pin=U4-12
+Added Pin To Net: NetName=GPIO19 Pin=U4-13
+Added Pin To Net: NetName=GPIO20 Pin=U4-14
+Added Pin To Net: NetName=GPIO3 Pin=U4-15
+Added Pin To Net: NetName=GPIO46 Pin=U4-16
+Added Pin To Net: NetName=DVP_Y3 Pin=U4-17
+Added Pin To Net: NetName=DVP_Y5 Pin=U4-18
+Added Pin To Net: NetName=DVP_Y2 Pin=U4-19
+Added Pin To Net: NetName=DVP_Y6 Pin=U4-20
+Add Pin To Net: Unknown Pin: Pin U4-21
+Add Pin To Net: Unknown Pin: Pin U4-23
+Add Pin To Net: Unknown Pin: Pin U4-24
+Add Pin To Net: Unknown Pin: Pin U4-25
+Add Pin To Net: Unknown Pin: Pin U4-26
+Add Pin To Net: Unknown Pin: Pin U4-27
+Add Pin To Net: Unknown Pin: Pin U4-28
+Add Pin To Net: Unknown Pin: Pin U4-29
+Add Pin To Net: Unknown Pin: Pin U4-30
+Add Pin To Net: Unknown Pin: Pin U4-31
+Add Pin To Net: Unknown Pin: Pin U4-32
+Add Pin To Net: Unknown Pin: Pin U4-33
+Add Pin To Net: Unknown Pin: Pin U4-34
+Add Pin To Net: Unknown Pin: Pin U4-35
+Add Pin To Net: Unknown Pin: Pin U4-36
+Add Pin To Net: Unknown Pin: Pin U4-37
+Add Pin To Net: Unknown Pin: Pin U4-38
+Add Pin To Net: Unknown Pin: Pin U4-39
+Add Pin To Net: Unknown Pin: Pin U4-40
+Add Pin To Net: Unknown Pin: Pin U4-41_1
+Add Pin To Net: Unknown Pin: Pin U4-41_2
+Add Pin To Net: Unknown Pin: Pin U4-41_3
+Add Pin To Net: Unknown Pin: Pin U4-41_4
+Add Pin To Net: Unknown Pin: Pin U4-41_5
+Add Pin To Net: Unknown Pin: Pin U4-41_6
+Add Pin To Net: Unknown Pin: Pin U4-41_7
+Add Pin To Net: Unknown Pin: Pin U4-41_8
+Add Pin To Net: Unknown Pin: Pin U4-41_9
+Added Pin To Net: NetName=5V Pin=U5-1
+Added Pin To Net: NetName=GPIO1 Pin=U5-2
+Added Pin To Net: NetName=GPIO39 Pin=U5-3
+Added Pin To Net: NetName=GPIO40 Pin=U5-4
+Added Pin To Net: NetName=GPIO41 Pin=U5-5
+Added Pin To Net: NetName=GPIO42 Pin=U5-6
+Added Pin To Net: NetName=GPIO1 Pin=U5-7
+Added Pin To Net: NetName=GND Pin=U5-10
+Added Pin To Net: NetName=NetJP1_6 Pin=U5-13
+Added Pin To Net: NetName=NetJP1_5 Pin=U5-14
+Added Pin To Net: NetName=NetJP1_4 Pin=U5-15
+Added Pin To Net: NetName=NetJP1_3 Pin=U5-16
+Added Pin To Net: NetName=NetJP1_2 Pin=U5-17
+Added Pin To Net: NetName=NetJP1_1 Pin=U5-18
+Added Pin To Net: NetName=GND Pin=U5-19
+Added Pin To Net: NetName=5V Pin=U5-20
+Added Pin To Net: NetName=NetR12_2 Pin=R12-2
+Added Net: Name=NetR12_2
+Add Class Member: Failed to add class member : Component J8 Jumper 4
+Added Member To Class: ClassName=Schematic_ESP32 Member=Component JP2 JP 2x5 2.54
